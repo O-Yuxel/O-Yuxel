@@ -65,7 +65,7 @@ I'm open to feedback, collaboration, and new ideas. If you're also passionate ab
 
 ## 📫 Connect with Me
 
-[![LinkedIn](https://www.linkedin.com/in/onur-yüksel-8a75b2419?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://www.linkedin.com/in/onur-yüksel)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/o-yuxel)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yukselonur2009@gmail.com)
 
