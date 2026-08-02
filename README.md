@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Adın Soyadın]
+# 👋 Hi, I'm Onur Yüksel
 
 🚀 **16-year-old aspiring Computer Scientist**  
 🎯 **Targeting Sorbonne University for Computer Science**  
